@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Runtime artifacts
+var/**
+!var/
+!var/logs/
+!var/runs/
+!var/reports/
+var/logs/**
+var/runs/**
+var/reports/**
+!var/logs/.gitkeep
+!var/runs/.gitkeep
+!var/reports/.gitkeep
+outputs/
+
+# Generated post-training round assets
+src/task_router_graph_train/assets/post_training/rounds/**
+
+# Local editor
+.vscode/
+.claude/
+
+# Cache
+hf-cache
+model-cache
+*.log
+.pyskill_runtime/
+*.egg-info/
+build/
+
+# Private local docs
+.private/
